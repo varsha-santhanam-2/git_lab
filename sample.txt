@@ -1,2 +1,19 @@
+
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+
+C
+C
+B
+
+
 this is the first file i am creating for devops
 
